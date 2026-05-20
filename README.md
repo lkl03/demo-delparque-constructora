@@ -1,2 +1,7 @@
-# demo-delparque-constructora
-Demo web para DelParque Constructora — diseñada por eterlab.
+# DelParque Constructora
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
